@@ -1,0 +1,8 @@
+# .NET build 
+**/bin/
+
+**/obj/
+
+# Angular build
+todo-angular/node_modules/
+todo-angular/dist/
