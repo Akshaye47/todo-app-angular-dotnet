@@ -8,7 +8,7 @@ npm start
 
 
 ### Backend (API)
-```bash
+
 cd Todo.Api
 dotnet restore
 dotnet run
